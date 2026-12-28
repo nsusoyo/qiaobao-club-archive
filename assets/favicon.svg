@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="7" fill="#b63a2c"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="4" fill="none" stroke="#f2ede1" stroke-opacity=".55" stroke-width="1.2"/>
+  <text x="32" y="46" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',serif" font-weight="900" font-size="39" fill="#f7f1e4">侨</text>
+</svg>
