@@ -6,6 +6,7 @@
 
 - **直接打开**：双击 `index.html`，用 Chrome / Edge / Firefox / Safari 打开即可，无需联网或安装依赖。
 - **本地服务器**（可选）：在项目目录执行任意静态服务器，例如 `python -m http.server 8000`，然后访问 `http://localhost:8000/`。
+- **在线访问**：<https://nsusoyo.github.io/qiaobao-club-archive/>（GitHub Pages；仓库：<https://github.com/nsusoyo/qiaobao-club-archive>）。
 
 ### 交互
 
